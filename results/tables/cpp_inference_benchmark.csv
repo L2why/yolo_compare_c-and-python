@@ -1,0 +1,4 @@
+model,model_path,images,repeats,imgsz,conf,iou,avg_ms,fps,min_ms,max_ms,total_detections,avg_detections_per_image
+yolov8n_baseline,models/yolov8n_baseline_best.onnx,9,5,640,0.25,0.45,95.735,10.446,83.938,107.853,30,0.667
+yolov8n_tuned_e50,models/yolov8n_tuned_e50_best.onnx,9,5,640,0.250,0.450,102.748,9.733,90.156,128.889,25,0.556
+yolov8s_baseline,models/yolov8s_baseline_best.onnx,9,5,640,0.250,0.450,231.553,4.319,212.250,257.561,30,0.667

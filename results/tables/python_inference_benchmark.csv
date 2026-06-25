@@ -1,0 +1,4 @@
+model,model_path,images,repeats,imgsz,conf,iou,avg_ms,fps,min_ms,max_ms,total_detections,avg_detections_per_image
+yolov8n_baseline,runs\detect\runs\yolov8n_baseline\weights\best.pt,9,5,640,0.25,0.45,68.94500222222224,14.504314566222199,47.84249999999979,94.42450000000058,30,0.6666666666666666
+yolov8n_tuned_e50,runs\detect\runs\yolov8n_tuned_e50\weights\best.pt,9,5,640,0.25,0.45,107.48388666666658,9.303720129708752,48.991800000000474,190.6745999999995,30,0.6666666666666666
+yolov8s_baseline,runs\detect\runs\yolov8s_baseline\weights\best.pt,9,5,640,0.25,0.45,333.39844222222223,2.9994141344351677,264.82380000000205,403.4238000000023,35,0.7777777777777778

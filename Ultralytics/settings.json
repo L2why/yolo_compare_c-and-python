@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "E:\\project\\yolo_compare\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "fcbdfd69f95e09dbd9c70ac4c50248d86ac01e07ecbf8f3d3908d4c5b8c921ae",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

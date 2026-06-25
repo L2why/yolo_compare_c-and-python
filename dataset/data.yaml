@@ -1,0 +1,6 @@
+path: E:/project/yolo_compare/dataset
+train: images/train
+val: images/val
+
+names:
+  0: H

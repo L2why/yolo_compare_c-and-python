@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/project/yolo_compare/cpp_infer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
